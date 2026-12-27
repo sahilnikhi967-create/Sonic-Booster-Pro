@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Booster Pro",
+  "description": "Native Android audio engine, 10-band equalizer, bass booster, spatial capability inspector, visualizer, and Media3 music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

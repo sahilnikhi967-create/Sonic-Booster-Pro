@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sonic Booster Pro</string>
+    <string name="brand_title">SONIC BOOSTER</string>
+    <string name="brand_badge">PRO</string>
+    <string name="tagline">Precision Android Audio Engine</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_eq">EQ</string>
+    <string name="nav_bass">Bass</string>
+    <string name="nav_player">Player</string>
+    <string name="nav_visualizer">Visual</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_compatibility">Diagnostics</string>
+
+    <!-- Home -->
+    <string name="mode_safe">Safe</string>
+    <string name="mode_normal">Normal</string>
+    <string name="mode_boost">Boost</string>
+    <string name="master_gain_label">In-App Gain</string>
+    <string name="master_reset">Reset</string>
+    <string name="soft_limiter_active">Soft limiter active</string>
+    <string name="clipping_guard_note">In-app digital gain only. System volume is never changed automatically.</string>
+    <string name="engine_active">In-App DSP Active</string>
+    <string name="engine_standby">Standby</string>
+    <string name="engine_bypass">Bypassed</string>
+
+    <!-- Playback & Library -->
+    <string name="player_title">Music Library</string>
+    <string name="player_empty_title">No Local Audio Found</string>
+    <string name="player_empty_hint">Grant audio permission to scan device music, or open any track directly using the file picker.</string>
+    <string name="player_permission_title">Audio Access Needed</string>
+    <string name="player_permission_hint">Allow media audio access so Sonic Booster Pro can discover local songs on your device.</string>
+    <string name="player_grant_permission">Allow Audio Access</string>
+    <string name="player_open_file">Open Audio File</string>
+    <string name="player_rescan">Rescan Library</string>
+    <string name="player_queue">Up Next</string>
+    <string name="player_queue_empty">Queue is empty</string>
+    <string name="playback_notification_channel_name">Audio Playback</string>
+    <string name="playback_notification_channel_desc">Media controls for Sonic Booster Pro background playback</string>
+
+    <!-- Equalizer -->
+    <string name="eq_title">Graphic Equalizer</string>
+    <string name="eq_subtitle">Hardware-mapped frequency bands</string>
+    <string name="eq_preset_label">Preset</string>
+    <string name="eq_unavailable">Equalizer effect is unavailable on this audio device or session.</string>
+
+    <!-- Bass & Spatial -->
+    <string name="bass_title">Bass &amp; Spatial Engine</string>
+    <string name="bass_boost_label">Bass Boost</string>
+    <string name="loudness_label">Loudness Enhancer</string>
+    <string name="spatial_label">Spatial Audio</string>
+    <string name="bass_unavailable">BassBoost hardware effect is not supported on this device.</string>
+
+    <!-- Visualizer -->
+    <string name="visualizer_title">Audio Visualizer</string>
+    <string name="visualizer_fps_label">Frame Rate</string>
+    <string name="visualizer_perf_mode">Performance Mode</string>
+    <string name="visualizer_paused_hint">Visualizer pauses automatically when playback stops or the screen is inactive.</string>
+
+    <!-- Compatibility -->
+    <string name="compat_title">Device Compatibility</string>
+    <string name="compat_honesty_notice">System-wide audio interception is restricted by Android. This app enhances its own Media3 playback session cleanly without microphone capture or root access.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_export">Export Settings</string>
+    <string name="settings_import">Import Settings</string>
+    <string name="settings_reset">Reset All Settings</string>
+    <string name="settings_about">About</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_version">App Version</string>
+    <string name="settings_privacy_body">Sonic Booster Pro runs 100% offline. It requests no microphone, location, contacts, or network tracking permissions. Audio processing happens strictly on your device using standard Android audio APIs.</string>
+    <string name="settings_about_body">Sonic Booster Pro combines a real Media3 ExoPlayer audio pipeline with hardware-backed Equalizer, BassBoost, LoudnessEnhancer, and Spatializer diagnostics. No fake amplifiers or misleading system-wide claims.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Cycle repeat mode</string>
+    <string name="cd_album_art">Album artwork</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_diagnostics">Open device compatibility</string>
+    <string name="cd_volume_dial">Master in-app gain rotary dial</string>
+</resources>
